@@ -9,7 +9,7 @@ Theme 2: Protecting Two-Wheeler Riders and Pedestrians.
 
 ## Why
 
-Riders on two-wheelers are blinded at night by oncoming high beams. India keeps
+Riders on two wheelers are blinded at night by oncoming high beams. India keeps
 no separate record of crashes caused by this glare, so nobody knows how often it
 happens on a given road. This tool is a first step: point a still phone at
 oncoming traffic, and it counts how many vehicles pass and how many use high beam.
