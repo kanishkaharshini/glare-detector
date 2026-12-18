@@ -130,3 +130,10 @@ The trained model is included (`glare/model.npz`), so light2 is only needed to r
 | NumPy, scikit-learn, pandas | BSD 3-Clause |
 | Streamlit | Apache 2.0 |
 | pytest | MIT |
+
+## Team
+
+- Kanishka Harshini P
+- Mohitha Shree D
+- Ashwath V
+- Sabareesh M
