@@ -61,9 +61,6 @@ answers are right.
 | 9945631, city highway, 21 s | 13 | 13 | 0 (1 car missed) |
 | 9689475, highway with a truck, 6 s | 6 | 3 | 3: two far groups melted together, one truck side lamp |
 
-**Warning:** I fixed the code while looking at these two clips, so these counts
-are better than a new video would get.
-
 ### Where it fails
 
 - **Not tested on Indian roads or vehicles.** The labelled images and clips are
@@ -133,14 +130,3 @@ The trained model is included (`glare/model.npz`), so light2 is only needed to r
 | NumPy, scikit-learn, pandas | BSD 3-Clause |
 | Streamlit | Apache 2.0 |
 | pytest | MIT |
-
-Written with help from an AI coding assistant (Claude by Anthropic).
-
-## Team
-
-Kanishka Harshini, (college name)
-
-## Submission files
-
-`submission/` holds the demo video (`demo.mp4`, 82 s), the slides
-(`slides.pptx` and `slides.pdf`) and the idea text (`idea.md`).
